@@ -2,7 +2,7 @@
 1. ### User Authorization
   * Backend: Jackie / Arianne
   * Frontend: Daniel / Patrick
-2. User interface, main page, adding Google map api
+2. ### User interface, main page, adding Google map api
   * Daniel / Patrick
 ***
 ## Tuesday   - Day 2:
