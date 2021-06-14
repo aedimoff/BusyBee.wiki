@@ -12,7 +12,7 @@ Backend database will store user auth information and user errand and route favo
 ##### 
 Frontend: React/Node.js
 
-The data will be visualized in a Web application. The Web app will also provide searching, mapping, and business info capability.
+Web application will be presented through a React/Node frontend user interface. The Web app will also provide searching, mapping, and business info capability.
 
 Technical challenges:
 
