@@ -21,6 +21,9 @@
 
 
 ## Wednesday - Day 3:
+1. Test and fully optimize User Authorization
+  * Backend: Jackie / Arianne
+  * Frontend: Daniel / Patrick
 
 ***
 
