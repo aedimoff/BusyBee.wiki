@@ -1,7 +1,7 @@
 Functionality & MVP
 -------------------
 -   [ ]  User authorization: sign up and log in
--   [ ]  CRUD: users, activities, favorites (categories)
+-   [ ]  CRUD: users, favorites
 -   [ ]  Interactive map utilizing Google map API, search functionality
 -   [ ]  User interface (main page) - retrieve currentUser activities when mainpage mounts, puts them in state, renders
 -   [ ]  Selectable activities, two views for selected and not selected
