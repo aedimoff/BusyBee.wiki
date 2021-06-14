@@ -4,11 +4,11 @@
 2. ### User Authorization
   * Backend: Jackie / Arianne
   * Frontend: Daniel / Patrick
-3. ### User interface, main page, adding Google map api
+3. ### researching Google map api
   * Daniel / Patrick
 ***
 ## Tuesday   - Day 2:
-1. ### Create an activity endpoint to receive new activity requests. 
+1. ### User interface / Main Page
 
 ***
 
@@ -19,6 +19,7 @@
 
 
 ## Thursday  - Day 4:
+1. ### Create an activity endpoint to receive new activity requests. 
 
 ***
 
