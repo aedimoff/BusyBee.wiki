@@ -21,7 +21,8 @@
 
 
 ## Thursday  - Day 4:
-1. ### Create an activity endpoint to receive new activity requests. 
+1. ### Implement API
+2. ### Create an activity endpoint to receive new activity requests. 
 
 ***
 
