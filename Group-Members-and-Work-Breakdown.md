@@ -4,7 +4,7 @@
 2. ### User Authorization
   * Backend: Jackie / Arianne
   * Frontend: Daniel / Patrick
-3. ### researching Google map api
+3. ### Researching Google map api
   * Daniel / Patrick
 ***
 ## Tuesday   - Day 2:
