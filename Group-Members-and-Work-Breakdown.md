@@ -28,6 +28,7 @@
 1. ### Implement API
   * Daniel / Patrick
 2. ### Create an activity endpoint to receive new activity requests.
+  * Jackie / Arianne
 3. ### Continuously test API function
   * All members 
 
