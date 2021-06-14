@@ -1,3 +1,16 @@
+# Team Members
+## Team Leader
+  * Arianne
+## Backend
+  * Jackie
+## Frontend
+  * Daniel
+## Switch
+  * Patrick
+
+***
+
+# Work Break Down
 ## Monday    - Day 1:
 ### 1. Setup Github repo, init express, mongo, react
   * All members
