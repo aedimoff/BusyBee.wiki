@@ -5,6 +5,8 @@
   * Jackie / Arianne
 3. ### Researching Google map api
   * Daniel / Patrick
+4. ### Backend Route Logic
+  * Arianne / Jackie
 ***
 ## Tuesday   - Day 2:
 1. ### User interface / Main Page
@@ -12,6 +14,8 @@
   *  Daniel / Patrick
 3. ### Splash
   *  Daniel / Patrick
+4. ### Backend Route Logic
+  * Arianne / Jackie
 ***
 
 
