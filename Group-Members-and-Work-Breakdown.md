@@ -10,6 +10,7 @@
 ***
 ## Tuesday   - Day 2:
 1. ### User interface / Main Page
+* All members
 2. ### Build navigation bar
   *  Daniel / Patrick
 3. ### Splash
