@@ -24,7 +24,7 @@
 1. ### Test and fully optimize User Authorization
   * Backend: Jackie / Arianne
   * Frontend: Daniel / Patrick
-2. Continue Building components for User Interface / Main Page
+2. ### Continue Building components for User Interface / Main Page
   * All members
 ***
 
