@@ -1,13 +1,9 @@
-## Day 1:
+## Monday    - Day 1:
 
-## Day 2:
+## Tuesday   - Day 2:
 
-## Day 3:
+## Wednesday - Day 3:
 
-## Day 4:
+## Thursday  - Day 4:
 
-## Day 5:
-
-## Day 6:
-
-## Day 7:
+## Friday    - Day 5:
