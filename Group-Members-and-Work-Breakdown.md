@@ -30,6 +30,8 @@
   *  Daniel / Patrick
 ### 4. Backend Route Logic
   * Arianne / Jackie
+### 3. CSS styling for navigation bar
+  * Daniel / Patrick
 ***
 
 
@@ -39,6 +41,8 @@
   * Frontend: Daniel / Patrick
 ### 2. Continue Building components for User Interface / Main Page
   * All members
+### 3. CSS styling for Splash / Main Page
+  * Daniel / Patrick
 ***
 
 
@@ -49,6 +53,8 @@
   * Jackie / Arianne
 ### 3. Continuously test API function
   * All members 
+### 3. CSS styling for interface
+  * Daniel / Patrick
 
 ***
 
@@ -58,3 +64,5 @@
   * Daniel / Patrick
 ### 2. Add "search to add new favorite" feature
   *  Jackie / Arianne
+### 3. additional CSS styling
+  * Daniel / Patrick
