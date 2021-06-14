@@ -37,4 +37,6 @@
 
 ## Friday    - Day 5:
 1. ### Add functionality to search for top rated
+  * Daniel / Patrick
 2. ### Add "search to add new favorite" feature
+  *  Jackie / Arianne
