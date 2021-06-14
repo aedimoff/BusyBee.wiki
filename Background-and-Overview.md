@@ -1,12 +1,11 @@
 Background and Overview
 
-Sometimes, when you're doing research, you don't just want to save a page; you want to save a whole group of tabs. If you get somewhere interesting, you may ask yourself, "How did I get here?" Rabbithole will tell you how, and let you save those paths.git
-
-Rabbithole will be accompanied by a Web application which lets a user visualize and interact with these saved paths. Potentially add a favorites feature -- favorite an entire tree/subtree: a RABBITHOLE!
+Sometimes, when you're planning out your day of errands, it can get overwhelming to keep track of everything you have to do, and the time you have to do it in. That's where we come in! ErrantErrands is a website that helps you plan those pesky errands in a way that gets you through your day efficiently, and leaves you with time to spare for the things you love to do. Don't waste your hard earned time, use ErrantErrands and you'll be feeling fine!
 
 We will need to:
 
--   Make a Chrome extension that collects data
--   Build a database to store user and browsing data
--   Construct a Web application for visualization of and interaction with the collected browser data
--   Decide how to handle privacy issues: ideally, store data on user machines and give them options to delete unwanted data
+-   Make a website that enables users to plan out errands in an efficient manner
+-   Use APIs to functionally map businesses that match a category, and the quickest route between them
+-   Build a site that's easy to use, pleasing to look at, and that saves people time and hard work
+-   Decide which features will be useful to the user, and how to seamlessly thread them into our website
+-   Construct our website in a way that lends a feeling of privacy to our users, with options to that end for deleting unwanted data
