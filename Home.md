@@ -4,3 +4,5 @@ Welcome to the ErrantErrands wiki!
 
 [Functionality and MVP](https://github.com/aedimoff/ErrantErrands/wiki/Functionality-and-MVP)
 
+[Group Members and Work Breakdown](https://github.com/aedimoff/ErrantErrands/wiki/Group-Members-and-Work-Breakdown)
+
