@@ -1,8 +1,10 @@
 ## Monday    - Day 1:
-1. ### User Authorization
+1. ### Setup Github repo, init express, mongo, react
+  * All members
+2. ### User Authorization
   * Backend: Jackie / Arianne
   * Frontend: Daniel / Patrick
-2. ### User interface, main page, adding Google map api
+3. ### User interface, main page, adding Google map api
   * Daniel / Patrick
 ***
 ## Tuesday   - Day 2:
