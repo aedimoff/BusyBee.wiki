@@ -22,6 +22,7 @@
 
 ## Thursday  - Day 4:
 1. ### Implement API
+  * Daniel / Patrick
 2. ### Create an activity endpoint to receive new activity requests. 
 
 ***
