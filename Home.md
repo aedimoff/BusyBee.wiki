@@ -1,6 +1,6 @@
 Welcome to the ErrantErrands wiki!
 
-ErrantErrands Live Link
+[ErrantErrands Live Link](https://erranterrands.herokuapp.com/)
 
 [Background and Overview](https://github.com/aedimoff/ErrantErrands/wiki/Background-and-Overview)
 
