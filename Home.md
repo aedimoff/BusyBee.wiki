@@ -1,6 +1,6 @@
 # Welcome to the Busy Bee wiki!
 
-### [Busy Bee Live Link](https://erranterrands.herokuapp.com/)
+### [Busy Bee Live Link](https://bizeebee.herokuapp.com/#/)
 
 [Background and Overview](https://github.com/aedimoff/BusyBee/wiki/Background-and-Overview)
 
